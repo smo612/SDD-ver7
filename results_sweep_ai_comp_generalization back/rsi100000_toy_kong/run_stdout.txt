@@ -1,0 +1,32 @@
+
+============================================================
+🚀 SDD Final Physics Simulation (RSI=100000.0x)
+⚙️  類比模式: TOY 50dB oracle (IBFD-SC 2025 baseline)
+🧠 AI-SIC (Diffusion) 啟用狀態: False
+🧠 Kong NN-SIC 啟用狀態: True
+============================================================
+
+➜ 生成干擾源 (Local TX)... ✅
+➜ 生成期望訊號 (Remote TX)... ✅
+➜ 執行 Toy 類比模擬 (50dB oracle)... ✅
+➜ 執行 Kong NN-SIC（toy oracle，MP-equivalent）... ✅
+➜ 執行 NTSCC 語意解碼... ✅
+
+============================================================
+📊 最終物理實驗報告 (Final Report)
+============================================================
+【實驗配置】
+  干擾強度: 100000.0x
+  類比模式: TOY 50dB oracle (IBFD-SC 2025 baseline)
+  後端去噪: KONG_MP_EQUIVALENT_V4
+
+【SINR 物理演進】
+  1. 原始輸入: -44.74 dB
+  2. 類比消除:   5.22 dB  (Gain: +49.95 dB)
+  3. 數位消除:  -1.34 dB  [kong_mp_equivalent_v4]
+
+【最終性能】
+  Total SIC: 43.40 dB
+  PSNR:      34.26 dB  <-- 關鍵結果！
+
+✅ 實驗成功！高畫質還原 (PSNR > 30dB)

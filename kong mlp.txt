@@ -1,0 +1,133 @@
+(sdd) ee715-3090@ee715-3090:~/文件/SDD VER6 (副本)$ python generate_kong_dataset.py
+
+============================================================
+Kong et al. TVT 2022 - 訓練資料生成
+  mest=13, target_len=8192
+  train=2000, val=200
+  RSI_SCALE=3150000.0
+============================================================
+[train]: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2000/2000 [6:05:08<00:00, 10.95s/it]
+  train: 2000 筆成功，0 筆失敗
+[val]: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 200/200 [36:51<00:00, 11.06s/it]
+  val: 200 筆成功，0 筆失敗
+
+✅ 儲存完成
+   kong_dataset_train.pt  (2000 筆)
+   kong_dataset_val.pt    (200 筆)
+(sdd) ee715-3090@ee715-3090:~/文件/SDD VER6 (副本)$ 
+(sdd) ee715-3090@ee715-3090:~/文件/SDD VER6 (副本)$ python train_kong_mlp.py
+  載入 kong_dataset_train.pt ...
+  載入 kong_dataset_val.pt ...
+Train: 64000 samples  Val: 3200 samples
+Device: cuda
+  Epoch   1  train=30.370326  val=30.488024                                                                                                                                                                 
+  ★ new best val=30.488024
+  Epoch   2  train=28.097892  val=28.319827                                                                                                                                                                 
+  ★ new best val=28.319827
+  Epoch   3  train=26.854864  val=27.635041                                                                                                                                                                 
+  ★ new best val=27.635041
+  Epoch   4  train=27.552487  val=26.118499                                                                                                                                                                 
+  ★ new best val=26.118499
+  Epoch   5  train=27.207409  val=29.086228                                                                                                                                                                 
+  Epoch   6  train=27.822485  val=29.360265                                                                                                                                                                 
+  Epoch   7  train=27.170496  val=29.088524                                                                                                                                                                 
+  Epoch   8  train=27.160963  val=29.108502                                                                                                                                                                 
+  Epoch   9  train=27.318341  val=29.055076                                                                                                                                                                 
+  Epoch  10  train=26.553554  val=28.116034                                                                                                                                                                 
+  Epoch  11  train=26.574337  val=27.341219                                                                                                                                                                 
+  Epoch  12  train=26.246330  val=27.596644                                                                                                                                                                 
+  Epoch  13  train=26.713690  val=27.342365                                                                                                                                                                 
+  Epoch  14  train=26.321733  val=24.831814                                                                                                                                                                 
+  ★ new best val=24.831814
+  Epoch  15  train=26.287309  val=28.105089                                                                                                                                                                 
+  Epoch  16  train=25.901056  val=27.590595                                                                                                                                                                 
+  Epoch  17  train=26.419058  val=25.536309                                                                                                                                                                 
+  Epoch  18  train=26.252661  val=26.987237                                                                                                                                                                 
+  Epoch  19  train=26.191395  val=28.598315                                                                                                                                                                 
+  Epoch  20  train=25.596873  val=27.506861                                                                                                                                                                 
+  Epoch  21  train=25.449872  val=29.758951                                                                                                                                                                 
+  Epoch  22  train=25.891051  val=27.027631                                                                                                                                                                 
+  Epoch  23  train=25.138973  val=27.865807                                                                                                                                                                 
+  Epoch  24  train=25.425191  val=27.487364                                                                                                                                                                 
+  Epoch  25  train=25.337524  val=26.273726                                                                                                                                                                 
+  Epoch  26  train=25.107021  val=28.209873                                                                                                                                                                 
+  Epoch  27  train=25.009546  val=27.248388                                                                                                                                                                 
+  Epoch  28  train=25.044551  val=27.231262                                                                                                                                                                 
+  Epoch  29  train=24.874747  val=25.063032                                                                                                                                                                 
+  Epoch  30  train=25.317686  val=24.994641                                                                                                                                                                 
+  Epoch  31  train=24.945511  val=28.356516                                                                                                                                                                 
+  Epoch  32  train=24.802645  val=27.706352                                                                                                                                                                 
+  Epoch  33  train=25.102558  val=24.439039                                                                                                                                                                 
+  ★ new best val=24.439039
+  Epoch  34  train=24.467793  val=26.974199                                                                                                                                                                 
+  Epoch  35  train=24.822008  val=26.758780                                                                                                                                                                 
+  Epoch  36  train=25.032033  val=27.594775                                                                                                                                                                 
+  Epoch  37  train=24.307617  val=24.649583                                                                                                                                                                 
+  Epoch  38  train=25.047269  val=27.426033                                                                                                                                                                 
+  Epoch  39  train=24.574004  val=24.998382                                                                                                                                                                 
+  Epoch  40  train=24.757544  val=26.868107                                                                                                                                                                 
+  Epoch  41  train=24.681837  val=23.958591                                                                                                                                                                 
+  ★ new best val=23.958591
+  Epoch  42  train=24.581590  val=24.973963                                                                                                                                                                 
+  Epoch  43  train=24.868030  val=26.468955                                                                                                                                                                 
+  Epoch  44  train=25.094435  val=24.869550                                                                                                                                                                 
+  Epoch  45  train=24.610858  val=27.307882                                                                                                                                                                 
+  Epoch  46  train=24.570474  val=26.011373                                                                                                                                                                 
+  Epoch  47  train=24.635453  val=28.015351                                                                                                                                                                 
+  Epoch  48  train=25.166189  val=25.525772                                                                                                                                                                 
+  Epoch  49  train=24.299481  val=27.340424                                                                                                                                                                 
+  Epoch  50  train=24.684607  val=25.533341                                                                                                                                                                 
+  Epoch  51  train=24.437920  val=26.652330                                                                                                                                                                 
+  Epoch  52  train=24.135997  val=25.986072                                                                                                                                                                 
+  Epoch  53  train=25.019432  val=24.504742                                                                                                                                                                 
+  Epoch  54  train=24.583360  val=26.523840                                                                                                                                                                 
+  Epoch  55  train=25.450034  val=27.791023                                                                                                                                                                 
+  Epoch  56  train=24.715447  val=26.021804                                                                                                                                                                 
+  Epoch  57  train=24.190622  val=26.165767                                                                                                                                                                 
+  Epoch  58  train=25.096887  val=27.513999                                                                                                                                                                 
+  Epoch  59  train=24.615134  val=27.137309                                                                                                                                                                 
+  Epoch  60  train=24.609114  val=27.244614                                                                                                                                                                 
+  Epoch  61  train=24.469730  val=27.713010                                                                                                                                                                 
+  Epoch  62  train=25.075702  val=26.316616                                                                                                                                                                 
+  Epoch  63  train=24.621930  val=26.050811                                                                                                                                                                 
+  Epoch  64  train=24.765584  val=26.802085                                                                                                                                                                 
+  Epoch  65  train=24.518194  val=24.628560                                                                                                                                                                 
+  Epoch  66  train=24.528511  val=26.581154                                                                                                                                                                 
+  Epoch  67  train=24.712867  val=25.670148                                                                                                                                                                 
+  Epoch  68  train=24.060761  val=24.476840                                                                                                                                                                 
+  Epoch  69  train=24.675857  val=24.809805                                                                                                                                                                 
+  Epoch  70  train=24.544287  val=23.389445                                                                                                                                                                 
+  ★ new best val=23.389445
+  Epoch  71  train=24.502327  val=26.260323                                                                                                                                                                 
+  Epoch  72  train=24.602848  val=27.506030                                                                                                                                                                 
+  Epoch  73  train=24.217706  val=24.934227                                                                                                                                                                 
+  Epoch  74  train=24.914733  val=25.468357                                                                                                                                                                 
+  Epoch  75  train=24.721666  val=28.601732                                                                                                                                                                 
+  Epoch  76  train=24.038713  val=25.507585                                                                                                                                                                 
+  Epoch  77  train=24.089960  val=25.611065                                                                                                                                                                 
+  Epoch  78  train=24.293335  val=25.309535                                                                                                                                                                 
+  Epoch  79  train=24.675603  val=25.958229                                                                                                                                                                 
+  Epoch  80  train=24.338730  val=24.598009                                                                                                                                                                 
+  Epoch  81  train=24.692743  val=26.176986                                                                                                                                                                 
+  Epoch  82  train=24.216757  val=26.918243                                                                                                                                                                 
+  Epoch  83  train=24.421979  val=25.549539                                                                                                                                                                 
+  Epoch  84  train=24.106862  val=26.181672                                                                                                                                                                 
+  Epoch  85  train=24.580315  val=24.735256                                                                                                                                                                 
+  Epoch  86  train=24.406197  val=25.440412                                                                                                                                                                 
+  Epoch  87  train=24.876544  val=25.821256                                                                                                                                                                 
+  Epoch  88  train=24.627587  val=26.377909                                                                                                                                                                 
+  Epoch  89  train=24.174424  val=26.855024                                                                                                                                                                 
+  Epoch  90  train=24.296944  val=23.658936                                                                                                                                                                 
+  Epoch  91  train=24.585577  val=28.374423                                                                                                                                                                 
+  Epoch  92  train=24.505429  val=26.902840                                                                                                                                                                 
+  Epoch  93  train=24.384539  val=27.813879                                                                                                                                                                 
+  Epoch  94  train=24.243376  val=28.329596                                                                                                                                                                 
+  Epoch  95  train=24.623814  val=25.171022                                                                                                                                                                 
+  Epoch  96  train=24.388051  val=27.914356                                                                                                                                                                 
+  Epoch  97  train=24.453866  val=25.876680                                                                                                                                                                 
+  Epoch  98  train=24.337066  val=26.300948                                                                                                                                                                 
+  Epoch  99  train=24.841586  val=23.630060                                                                                                                                                                 
+  Epoch 100  train=24.405141  val=26.365841                                                                                                                                                                 
+
+✅ 訓練完成  best_val=23.389445
+   模型存至 kong_models/kong_mlp/best.pt

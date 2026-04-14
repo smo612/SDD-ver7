@@ -1,0 +1,15 @@
+{
+  "backend": "MP",
+  "snr_db": 25.0,
+  "Supp_analog": 49.998534973007274,
+  "SINR_analog": -9.720075911008474,
+  "Digital_gain": 19.00300494966283,
+  "Digital_supp_si": 18.44659109881192,
+  "SINR_after_digital": 9.282929038654357,
+  "Total_supp_SI_only": 68.44512607181919,
+  "params": {
+    "L": null,
+    "lambda": null
+  },
+  "pilot_correction": null
+}

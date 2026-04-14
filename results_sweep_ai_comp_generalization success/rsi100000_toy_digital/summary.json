@@ -1,0 +1,11 @@
+{
+  "rsi_scale": 100000,
+  "run_tag": "toy_digital",
+  "local_img": "data/kodak/kodim01.png",
+  "remote_img": "data/kodak/kodim24.png",
+  "time_sec": 11.860074996948242,
+  "sinr_pre": -44.73550579303279,
+  "sinr_after_analog": 5.218581622808935,
+  "sinr_after_digital": 25.0,
+  "psnr": 34.262786865234375
+}

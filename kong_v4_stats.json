@@ -1,0 +1,10 @@
+{
+  "global_nl_std_mean": 1.0645015976220937,
+  "global_nl_std_median": 0.7872652809484101,
+  "global_nl_std_std": 0.837543122409531,
+  "n_train_chunks": 24000,
+  "n_val_chunks": 2400,
+  "n_input": 78,
+  "mest": 13,
+  "nl_order": 3
+}

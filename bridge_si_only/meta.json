@@ -1,0 +1,32 @@
+{
+  "snr_db": 25.0,
+  "rsi_scale": 500.0,
+  "SINR_pre": -Infinity,
+  "SINR_analog": -Infinity,
+  "Supp_analog": NaN,
+  "noise_var": 3.1622776601683792e-21,
+  "P_main": 0.0,
+  "amp_scale": 1.0,
+  "analog_mode": "toy_50dB",
+  "toy_sic_db": 50.0,
+  "analog_sic_info": {
+    "mode": "toy_kmatch",
+    "ASIC_L": 9,
+    "ASIC_P": 7,
+    "ASIC_P_use": 7,
+    "ASIC_NSYM": 2000,
+    "BO_DB": 0.0,
+    "enable_pa_nonlinearity": true,
+    "AUX_DISABLE_IQPA": false,
+    "ASIC_FORCE_LINEAR_WHEN_PA_OFF": true,
+    "k_amp": 0.0031622776601683794,
+    "P_rsi_before": 160.09989027242716,
+    "P_rsi_after": 0.0016009989027242727,
+    "analog_supp_db": 49.99999999999999,
+    "actual_suppression_db": 49.99999999999999,
+    "P_main": 1e-18,
+    "noise_var": 3.1622776601683792e-21,
+    "SINR_pre_db": -202.04391034267235,
+    "SINR_analog_db": -152.04391034267235
+  }
+}

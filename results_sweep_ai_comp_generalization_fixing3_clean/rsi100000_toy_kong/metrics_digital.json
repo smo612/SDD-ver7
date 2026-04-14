@@ -1,0 +1,6 @@
+{
+  "backend": "kong_mp_equivalent_v4",
+  "SINR_after_digital": -1.3395185251491972,
+  "SINR_analog": 5.218581622808935,
+  "note": "toy oracle analog \u4e0b NN \u9000\u5316\u70ba MP\uff0c\u7269\u7406\u4e0a\u6b63\u78ba"
+}

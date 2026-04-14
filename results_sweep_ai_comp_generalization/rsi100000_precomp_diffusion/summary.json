@@ -1,0 +1,11 @@
+{
+  "rsi_scale": 100000,
+  "run_tag": "precomp_diffusion",
+  "local_img": "data/kodak/kodim01.png",
+  "remote_img": "data/kodak/kodim24.png",
+  "time_sec": 13.067463397979736,
+  "sinr_pre": -44.73550579303279,
+  "sinr_after_analog": 19.91282100571123,
+  "sinr_after_digital": NaN,
+  "psnr": 34.69514846801758
+}

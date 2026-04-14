@@ -1,0 +1,21 @@
+# 虛擬環境
+venv/
+env/
+.env
+
+# 模型權重與檢查點
+*.pth
+*.h5
+*.pt
+*.ckpt
+
+# 資料集與日誌
+datasets/
+data/
+logs/
+*.csv
+*.mat
+
+# 快取與編譯檔
+__pycache__/
+*.pyc
