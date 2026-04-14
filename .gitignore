@@ -1,21 +1,24 @@
-# 虛擬環境
-venv/
-env/
-.env
-
-# 模型權重與檢查點
-*.pth
-*.h5
-*.pt
-*.ckpt
-
-# 資料集與日誌
-datasets/
+# 忽略大型資料夾 (模型與資料集)
+ddpm_models/
+DIV2K_train_HR/
 data/
-logs/
-*.csv
-*.mat
-
-# 快取與編譯檔
+checkpoints/
+kong_models/
+runs/
 __pycache__/
-*.pyc
+
+# 忽略各種實驗結果與圖片資料夾
+results_sweep*/
+photo/
+photo_processed/
+
+# 忽略大型檔案類型
+*.pt
+*.png
+*.h5
+
+# 忽略一些看起來是執行時產生的空擋案或暫存檔
+--toy-analog
+--rsi-scale
+--remote
+--local
